@@ -1,0 +1,35 @@
+# RTSP Stream Configuration
+# This is an example configuration file. Copy this to config.yaml and customize.
+
+rtsp:
+  username: "your_username_here"
+  password: "your_password_here"
+  ip_address: "192.168.1.100"
+  port: 554
+  channel: 401
+  # Full URL will be: rtsp://username:password@ip_address:port/Streaming/Channels/channel
+
+display:
+  window_name: "RTSP Stream"
+  width: 0  # 0 means use original width
+  height: 0  # 0 means use original height
+  fullscreen: false
+
+recording:
+  enabled: false
+  path: "./recordings"
+  fps: 30
+  codec: "mp4v"  # or "XVID", "MJPG", etc.
+  filename_format: "recording_%Y%m%d_%H%M%S.mp4"
+
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file: "rtsp_stream.log"
+  console: true
+  file_enabled: true
+
+stream:
+  reconnect_attempts: 3
+  reconnect_delay: 5  # seconds
+  buffer_size: 1  # frames to buffer
+  timeout: 30  # seconds
