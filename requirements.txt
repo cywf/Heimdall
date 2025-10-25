@@ -1,0 +1,19 @@
+# Core dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Configuration management
+python-dotenv>=1.0.0
+PyYAML>=6.0
+
+# Logging and monitoring
+colorlog>=6.7.0
+
+# Development dependencies
+# Uncomment these for development
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+# black>=23.0.0
+# flake8>=6.0.0
+# pylint>=2.17.0
+# mypy>=1.4.0
