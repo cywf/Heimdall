@@ -304,7 +304,9 @@ class RTSPStreamViewer:
                     if processed_frame is not None:
                         cv2.imshow(window_name, processed_frame)
                 
-                self.logger.info("Starting stream display. Press 'q' to quit, 'r' to toggle recording.")
+                self.logger.info(
+                    "Starting stream display. Press 'q' to quit, 'r' to toggle recording."
+                )
                 
                 frame_count = 0
                 failed_reads = 0
@@ -316,7 +318,9 @@ class RTSPStreamViewer:
                     if not ret or frame is None:
                         failed_reads += 1
                         if failed_reads >= max_failed_reads:
-                            self.logger.error("Too many failed frame reads. Attempting reconnection...")
+                            self.logger.error(
+                                "Too many failed frame reads. Attempting reconnection..."
+                            )
                             break
                         continue
                     
